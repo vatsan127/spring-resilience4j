@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: spring-resilience4j
+
+resilience4j:
+  bulkhead:
+    instances:
+      slow:
+        maxConcurrentCalls: 2
+        maxWaitDuration: 0
